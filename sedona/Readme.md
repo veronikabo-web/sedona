@@ -1,7 +1,7 @@
 # Личный проект «{{projectTitle}}»
 
-* Студент: [{{userName}}]({{userProfile}}).
-* Наставник: `Неизвестно`.
+* Студент: [{{Veronika}}]({{https://htmlacademy.ru/profile/veronica}}).
+* Наставник: `none`.
 
 ---
 
